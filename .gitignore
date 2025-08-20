@@ -1,0 +1,29 @@
+# Cache/artefatos do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Bancos, caches ou arquivos temporários
+*.db
+*.log
+
+# Ambientes virtuais (não versionar)
+.venv/
+venv/
+ENV/
+
+# Artefatos de build (Poetry / PyInstaller)
+dist/
+build/
+*.spec
+
+# Configurações de IDE/editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db

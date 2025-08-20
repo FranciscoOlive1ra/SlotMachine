@@ -1,0 +1,24 @@
+
+[tool.poetry]
+name = "slots3"
+version = "1.0.0"
+description = "Máquina caça-níquel (3 imagens) em Tkinter usando Pillow. Projeto pronto com Poetry, build e executável opcional."
+authors = ["Seu Nome <seu.email@example.com>"]
+readme = "README.md"
+packages = [{ include = "slots3" }]
+include = ["slots3/assets/*.png"]
+
+[tool.poetry.dependencies]
+python = ">=3.9,<4.0"
+pillow = "^10.4.0"
+
+[tool.poetry.group.dev.dependencies]
+# Instala PyInstaller apenas quando o Python < 3.14 (compatível).
+pyinstaller = { version = "^6.10", python = "<3.14" }
+
+[tool.poetry.scripts]
+slots3 = "slots3.main:main"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
